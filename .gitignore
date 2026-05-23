@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+dist
+.vercel
+.env*.local
+public/sw.js
+public/workbox-*.js
+public/fallback-*.js
+npm-debug.log*
+.npm-cache

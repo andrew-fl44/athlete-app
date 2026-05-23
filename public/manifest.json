@@ -1,0 +1,19 @@
+{
+  "name": "Track Journal",
+  "short_name": "Track",
+  "description": "Премиальный журнал тренировок для легкоатлетов",
+  "lang": "ru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08090b",
+  "theme_color": "#08090b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
